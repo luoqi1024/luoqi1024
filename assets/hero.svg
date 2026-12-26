@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <title>luoqi · Code &amp; Photography</title>
+  <desc>A silver film camera in the mountains at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#efebda"/><stop offset="1" stop-color="#ffdfae"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff8544"/><stop offset="1" stop-color="#ed4225"/>
+    </linearGradient>
+    <linearGradient id="silver">
+      <stop stop-color="#afbfba"/><stop offset=".1" stop-color="#efeddd"/><stop offset=".5" stop-color="#fff6dd"/><stop offset=".97" stop-color="#c8cfbf"/><stop offset="1" stop-color="#8fa8a6"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".33" cy=".22" r=".8">
+      <stop stop-color="#547f86"/><stop offset=".5" stop-color="#173440"/><stop offset=".84" stop-color="#0c2028"/><stop offset="1" stop-color="#427071"/>
+    </radialGradient>
+    <pattern id="leather" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#17252a"/><circle cx="1" cy="1" r=".9" fill="#425458"/>
+      <circle cx="3.5" cy="3.5" r=".9" fill="#384945"/>
+    </pattern>
+    <pattern id="grip" width="4" height="8" patternUnits="userSpaceOnUse">
+      <rect width="4" height="8" fill="#253237"/><path d="M1 0v8" stroke="#869490" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle r=".75" cx="2" cy="2" fill="#2c403e"/>
+    </pattern>
+    <path id="pine" d="M0 0l-4 16 2-1-6 12 4-1-7 13 6-2-9 15 11-3v11h6V49l11 3-9-15 6 2-7-13 4 1-6-12 2 1Z"/>
+  </defs>
+  <rect width="1200" height="340" fill="url(#sky)"/>
+  <circle cx="772" cy="147" r="112" fill="url(#sun)"/>
+  <path d="M500 139l183-3 77 3-150 3zm153-42 67-2 16 2-56 2zm306-35 179-4 42 4-174 2zM532 160l180-3 39 3-65 3z" fill="#fff4d9"/>
+  <g fill="none" stroke="#263e40" stroke-linecap="round">
+    <path d="M547 88q10-2 16 5 4-10 16-12m15-18q6 0 10 4 2-6 10-7m-22 46q6 0 10 5 3-6 10-8" stroke-width="2.8"/>
+  </g>
+  <path fill="#9eafa4" d="M366 269l137-56 28 1 34-19 8 3 42-33 13 8 34-32 17 9 33 27 40 12 40 15 75-45 53-37 28 5 34-39 10 7 30-29 14 11 17-6 37 20 43-33 32-14 35-27v290H366Z"/>
+  <path fill="#577f80" d="M339 300l171-68 26-2 33-19 21-4 38-33 15-3 23-18 13 5 43-46 13 9 17 26 11 4 17 23 65 24 86-36 61-13 30-30 26-11 22-30 8 4 15-16 26 23 26 16 7-2 20-20 16 6 22-17v217H339Z"/>
+  <path fill="#fff2d6" d="M586 213l42-39 15-3 23-18 13 5 43-46 13 9 17 26 11 4 17 23 32 12-41-4-31-28-11 1-4-14-6-4-15 36 1-22-13 21-16 5-29 23 30-34-10-7-14 23-18 5 8-10-18 7zm394-54 42-40 26-11 22-30 8 4 15-16 26 23 26 16-27-5-21-19 12 24-20-12-15 13 5-16-28 34 2-11-43 36 3-12z"/>
+  <path fill="#365e65" d="M315 315l131-43 34-2 58-26 33 1 44-26 18 3 31-21 21-10 26-22-18 31 25-14 4-24 25 38 66 17 102 17 82-35 79-62 24-17 3 7 40-15 8 2 49-41v230H315Z"/>
+  <path fill="#77a29a" d="M410 273h790v67H410z"/>
+  <path stroke="#ffe4b2" stroke-width="3" d="M555 280h138m18 0h125m-215 8h115m-158 12h70m38 4h70m-114 10h68m-91 14h64"/>
+  <path fill="#1e3e45" d="M0 306l128-11 106 3 77-14 54-8 102-22 82-5 114 24H535l30 7-58 5 54 7 56 5-130 4 40 5 70 6 36 11-187 4 69 4 168 9H0Zm1200-165-84 13-45 31-44 14-21 19-86 38-93 17h373Z"/>
+  <g fill="#1e3e45">
+    <use href="#pine" transform="translate(275 296) scale(0.00)"/>
+    <use href="#pine" transform="translate(281 295) scale(0.01)"/>
+    <use href="#pine" transform="translate(287 293) scale(0.02)"/>
+    <use href="#pine" transform="translate(293 291) scale(0.03)"/>
+    <use href="#pine" transform="translate(299 290) scale(0.04)"/>
+    <use href="#pine" transform="translate(305 288) scale(0.06)"/>
+    <use href="#pine" transform="translate(311 287) scale(0.07)"/>
+    <use href="#pine" transform="translate(317 285) scale(0.07)"/>
+    <use href="#pine" transform="translate(323 284) scale(0.08)"/>
+    <use href="#pine" transform="translate(329 284) scale(0.06)"/>
+    <use href="#pine" transform="translate(335 281) scale(0.09)"/>
+    <use href="#pine" transform="translate(341 282) scale(0.07)"/>
+    <use href="#pine" transform="translate(347 282) scale(0.05)"/>
+    <use href="#pine" transform="translate(353 279) scale(0.09)"/>
+    <use href="#pine" transform="translate(359 279) scale(0.07)"/>
+    <use href="#pine" transform="translate(365 274) scale(0.14)"/>
+    <use href="#pine" transform="translate(371 274) scale(0.12)"/>
+    <use href="#pine" transform="translate(377 274) scale(0.10)"/>
+    <use href="#pine" transform="translate(383 270) scale(0.17)"/>
+    <use href="#pine" transform="translate(389 268) scale(0.18)"/>
+    <use href="#pine" transform="translate(395 272) scale(0.09)"/>
+    <use href="#pine" transform="translate(401 270) scale(0.10)"/>
+    <use href="#pine" transform="translate(407 269) scale(0.10)"/>
+    <use href="#pine" transform="translate(413 268) scale(0.11)"/>
+    <use href="#pine" transform="translate(419 261) scale(0.22)"/>
+    <use href="#pine" transform="translate(425 261) scale(0.21)"/>
+    <use href="#pine" transform="translate(431 257) scale(0.26)"/>
+    <use href="#pine" transform="translate(437 255) scale(0.28)"/>
+    <use href="#pine" transform="translate(443 263) scale(0.11)"/>
+    <use href="#pine" transform="translate(449 253) scale(0.28)"/>
+    <use href="#pine" transform="translate(455 257) scale(0.19)"/>
+    <use href="#pine" transform="translate(461 257) scale(0.17)"/>
+    <use href="#pine" transform="translate(467 248) scale(0.31)"/>
+    <use href="#pine" transform="translate(473 244) scale(0.37)"/>
+    <use href="#pine" transform="translate(479 254) scale(0.17)"/>
+    <use href="#pine" transform="translate(485 249) scale(0.26)"/>
+    <use href="#pine" transform="translate(491 240) scale(0.41)"/>
+    <use href="#pine" transform="translate(497 253) scale(0.13)"/>
+    <use href="#pine" transform="translate(503 242) scale(0.33)"/>
+    <use href="#pine" transform="translate(509 234) scale(0.45)"/>
+    <use href="#pine" transform="translate(515 248) scale(0.18)"/>
+    <use href="#pine" transform="translate(521 244) scale(0.24)"/>
+    <use href="#pine" transform="translate(527 236) scale(0.37)"/>
+    <use href="#pine" transform="translate(533 230) scale(0.47)"/>
+    <use href="#pine" transform="translate(539 231) scale(0.41)"/>
+    <use href="#pine" transform="translate(545 225) scale(0.52)"/>
+    <use href="#pine" transform="translate(551 225) scale(0.50)"/><use href="#pine" transform="translate(1080 153) scale(0.69)"/>
+    <use href="#pine" transform="translate(1086 156) scale(0.60)"/>
+    <use href="#pine" transform="translate(1092 116) scale(1.30)"/>
+    <use href="#pine" transform="translate(1098 139) scale(0.84)"/>
+    <use href="#pine" transform="translate(1104 129) scale(1.00)"/>
+    <use href="#pine" transform="translate(1110 118) scale(1.15)"/>
+    <use href="#pine" transform="translate(1116 141) scale(0.69)"/>
+    <use href="#pine" transform="translate(1122 115) scale(1.14)"/>
+    <use href="#pine" transform="translate(1128 108) scale(1.23)"/>
+    <use href="#pine" transform="translate(1134 100) scale(1.35)"/>
+    <use href="#pine" transform="translate(1140 106) scale(1.21)"/>
+    <use href="#pine" transform="translate(1146 132) scale(0.69)"/>
+    <use href="#pine" transform="translate(1152 119) scale(0.89)"/>
+    <use href="#pine" transform="translate(1158 138) scale(0.51)"/>
+    <use href="#pine" transform="translate(1164 104) scale(1.09)"/>
+    <use href="#pine" transform="translate(1170 130) scale(0.58)"/>
+    <use href="#pine" transform="translate(1176 132) scale(0.50)"/>
+    <use href="#pine" transform="translate(1182 111) scale(0.86)"/>
+    <use href="#pine" transform="translate(1188 119) scale(0.67)"/>
+    <use href="#pine" transform="translate(1194 83) scale(1.31)"/>
+    <use href="#pine" transform="translate(1200 91) scale(1.13)"/>
+  </g>
+  <path fill="#112930" d="M585 340l139-36 26 1 79-22 196-27 175-59v143Z"/>
+  <g fill="#112930"><use href="#pine" transform="translate(1060 218) scale(0.54)"/>
+    <use href="#pine" transform="translate(1068 233) scale(0.22)"/>
+    <use href="#pine" transform="translate(1076 214) scale(0.53)"/>
+    <use href="#pine" transform="translate(1084 201) scale(0.73)"/>
+    <use href="#pine" transform="translate(1092 209) scale(0.54)"/>
+    <use href="#pine" transform="translate(1100 199) scale(0.68)"/>
+    <use href="#pine" transform="translate(1108 183) scale(0.95)"/>
+    <use href="#pine" transform="translate(1116 209) scale(0.42)"/>
+    <use href="#pine" transform="translate(1124 177) scale(0.97)"/>
+    <use href="#pine" transform="translate(1132 200) scale(0.49)"/>
+    <use href="#pine" transform="translate(1140 186) scale(0.71)"/>
+    <use href="#pine" transform="translate(1148 159) scale(1.17)"/>
+    <use href="#pine" transform="translate(1156 129) scale(1.68)"/>
+    <use href="#pine" transform="translate(1164 178) scale(0.74)"/>
+    <use href="#pine" transform="translate(1172 136) scale(1.47)"/>
+    <use href="#pine" transform="translate(1180 163) scale(0.94)"/>
+    <use href="#pine" transform="translate(1188 128) scale(1.54)"/>
+    <use href="#pine" transform="translate(1196 104) scale(1.94)"/></g>
+  <path fill="url(#dots)" opacity=".13" d="M0 0h1200v340H0z"/>
+  <!-- Hand-drawn wordmark -->
+  <g fill="none" stroke="#142f35" stroke-width="25" stroke-linejoin="round">
+    <path d="M96 73v103q0 16 19 16M144 105v53c0 51 63 42 63 1v-54m0 44v54"/>
+    <circle cx="281" cy="154" r="39"/>
+    <circle cx="389" cy="154" r="39"/>
+    <path d="M428 105v134m47-134v98"/>
+  </g>
+  <circle cx="475" cy="76" r="15" fill="#f15d32"/>
+  <text x="84" y="252" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="21" letter-spacing="3.6" fill="#18363a">CODE &amp; PHOTOGRAPHY</text>
+  <!-- 35 mm SLR -->
+  <g transform="translate(917 193) rotate(-9)" stroke="#101f25" stroke-linejoin="round">
+    <g stroke-width="4" fill="url(#silver)">
+      <rect x="-155" y="-96" width="58" height="27" rx="5"/>
+      <rect x="-151" y="-91" width="50" height="11" fill="url(#grip)" stroke-width="2"/>
+      <rect x="-93" y="-89" width="26" height="15" rx="4"/>
+      <rect x="93" y="-97" width="50" height="28" rx="4"/>
+      <rect x="94" y="-90" width="48" height="11" fill="url(#grip)" stroke-width="2"/>
+      <path d="M-26-117h52v10h-52z"/>
+      <rect x="-178" y="-50" width="355" height="25" rx="8"/>
+      <rect x="-168" y="-76" width="336" height="166" rx="12" stroke-width="6"/>
+      <path d="M-168-33h336V74h-336Z" fill="url(#leather)"/>
+      <path d="M-73-33l6-43 26-31h82l26 31 6 43Z"/>
+      <path d="M-44-35l6-64h76l6 64" fill="#f4f0de" stroke="none"/>
+    </g>
+    <path d="M-168-56h95m147 0h91" stroke-width="2" opacity=".42"/>
+    <text y="-72" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="25" font-style="italic" stroke="none" fill="#17262c">luoqi</text>
+    <text x="88" y="-43" font-family="Arial,sans-serif" font-weight="bold" font-size="17" stroke="none" fill="#17262c">FM3A</text>
+    <circle cx="-136" cy="-53" r="10" fill="#0e191e"/>
+    <circle cx="-136" cy="-53" r="6" fill="#ff592c"/>
+    <path d="M-135 7l17-26" stroke-width="13" stroke-linecap="round"/>
+    <path d="M-135 7l17-26" stroke="#c2c6b6" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-135" cy="7" r="9" stroke-width="3" fill="url(#silver)"/>
+    <rect x="113" y="-29" width="42" height="97" rx="9" fill="url(#leather)" stroke-width="4"/>
+    <circle cx="91" cy="-14" r="8" fill="url(#silver)" stroke-width="3"/>
+    <g transform="translate(0 23)">
+      <circle r="87" fill="url(#silver)" stroke-width="5"/>
+      <circle r="81" fill="#15222a" stroke-width="3"/>
+      <circle r="76" stroke="#687773" stroke-width="6" stroke-dasharray="1.7 3.08" fill="none"/>
+      <circle r="70" fill="#172429" stroke="#b5b7a9" stroke-width="1.7"/>
+      <circle r="54" fill="#121d24" stroke="#737e77" stroke-width="2"/>
+      <path id="lens" d="M-58 0a58 58 0 1 1 116 0" fill="none" stroke="none"/>
+      <text fill="#fff3d7" stroke="none" font-family="monospace" font-size="10.5" letter-spacing="1.45"><textPath href="#lens" text-anchor="middle" startOffset="50%">50mm  1:1.4</textPath></text>
+      <path d="M-24 56a61 61 0 0 0 48 0" stroke="#f27538" stroke-width="3" fill="none"/>
+      <circle r="47" fill="url(#glass)" stroke="#030e14" stroke-width="6"/>
+      <circle r="33" fill="#12313e" stroke="#71918c" stroke-width="1.4"/>
+      <circle r="24" fill="#09151e"/>
+      <path d="M-41-9a42 42 0 0 1 42-33L-8-19Q-20-16-24-4Z" fill="#fff2cf" stroke="none" opacity=".78"/>
+      <path d="M12 39q20-6 26-24l-18 5Z" fill="#78bdab" stroke="none"/>
+      <circle cx="14" cy="12" r="6" fill="#f68643" stroke="none"/>
+      <circle cx="-12" cy="-9" r="4" fill="white" stroke="none"/>
+    </g>
+  </g>
+  <path d="M24 53V24h29m1094 0h29v29" fill="none" stroke="#263f42" stroke-width="3"/>
+  <path d="M24 287v29h29m1094 0h29v-29" fill="none" stroke="#f9efd6" stroke-width="3"/>
+</svg>
