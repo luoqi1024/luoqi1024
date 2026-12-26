@@ -13,7 +13,7 @@
   <img width="86%" alt="C · C++ · C# · Java · Python · JavaScript · HTML · CSS · Git · Linux · Docker · VS Code" src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,html,css,git,linux,docker,vscode&amp;theme=dark">
 </p>
 
-<img src="./assets/stats.svg" width="100%" alt="近一年 GitHub 贡献、活跃天数、当前和最长连续贡献天数，以及原创公开仓库的语言分布">
+<picture><source media="(max-width: 760px)" srcset="./assets/stats-mobile.svg"><img src="./assets/stats.svg" width="100%" alt="近一年 GitHub 贡献、活跃天数、当前和最长连续贡献天数，以及原创公开仓库的语言分布"></picture>
 
 <img src="./assets/snake.svg" width="100%" alt="贪吃蛇穿过我的贡献日历">
 

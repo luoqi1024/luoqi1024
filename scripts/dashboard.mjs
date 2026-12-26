@@ -30,19 +30,21 @@ const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replace
 const label=(x,y,val,size=18,color='#c6d4f5',extra='')=>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" ${extra}>${escape(val)}</text>`;
 const bg='<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#0b1028"/><stop offset="1" stop-color="#1b1439"/></linearGradient></defs>';
-function save(name,height,alt,body){
-  writeFileSync('assets/'+name+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="${height}" viewBox="0 0 1000 ${height}" font-family="Consolas, 'Liberation Mono', monospace">
+function save(name,height,alt,body,width=1000){
+  writeFileSync('assets/'+name+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="Consolas, 'Liberation Mono', monospace">
 <title>${escape(alt)}</title>
-${bg}<rect width="1000" height="${height}" fill="url(#bg)" rx="14"/>
+${bg}<rect width="${width}" height="${height}" fill="url(#bg)" rx="14"/>
 ${body}
 </svg>\n`);
 }
 const white='#f4f5ff',cyan=colors[0],pink=colors[2],muted='#a2abd1';
 const bold='font-weight="bold"', right='text-anchor="end"';
 const title=(x,y,n,s)=>label(x,y,n,22,cyan,bold)+label(x+48,y,s,22,white,bold);
-let stats=title(32,42,'01','GITHUB STATS')+title(535,42,'02','LANGUAGES');
-stats+='<path stroke="#35335a" stroke-width="2" d="M500 24v202"/>';
-stats+=label(465,41,date,16,muted,right)+label(965,41,'BY SIZE',16,muted,right);
+let stats=title(32,42,'01','GITHUB STATS');
+let stack=title(535,42,'02','LANGUAGES');
+const divider='<path stroke="#35335a" stroke-width="2" d="M500 24v202"/>';
+stats+=label(465,41,date,16,muted,right);
+stack+=label(965,41,'BY SIZE',16,muted,right);
 for(const [i,[v,t]] of [[total,'Contributions'],[counts.filter(Boolean).length,'Active days'],[Math.max(0,current),'Streak · days'],[longest,'Best · days']].entries()){
   const x=i%2?271:34,y=i<2?109:194;
   stats+=label(x,y,v,48,colors[i],bold)+label(x,y+26,t,19);
@@ -50,13 +52,17 @@ for(const [i,[v,t]] of [[total,'Contributions'],[counts.filter(Boolean).length,'
 let x=535;
 langs.forEach(([name,n],i)=>{
   const w=n/bytes*430;
-  stats+=`<rect x="${x.toFixed(2)}" y="72" width="${w.toFixed(2)}" height="18" fill="${colors[i]}"/>`;
+  stack+=`<rect x="${x.toFixed(2)}" y="72" width="${w.toFixed(2)}" height="18" fill="${colors[i]}"/>`;
   x+=w;
   const left=i%2?768:535, y=130+Math.floor(i/2)*40;
-  stats+=`<circle cx="${left+6}" cy="${y-6}" r="6" fill="${colors[i]}"/>`+
+  stack+=`<circle cx="${left+6}" cy="${y-6}" r="6" fill="${colors[i]}"/>`+
     label(left+22,y,name,18,white)+label(left+196,y,(100*n/bytes).toFixed(1)+'%',17,muted,right);
 });
-save('stats',248,`${date} · ${total} contributions · ${longest} day best streak · public source languages`,stats);
+const summary=`${date} · ${total} contributions · ${longest} day best streak · public source languages`;
+save('stats',248,summary,stats+divider+stack);
+save('stats-mobile',488,summary,stats+
+  '<path stroke="#35335a" stroke-width="2" d="M30 249h440"/>'+
+  '<g transform="translate(-500 250)">'+stack+'</g>',500);
 
 // Traverse one week at a time in a continuous S path, including empty days.
 const level=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE'];
