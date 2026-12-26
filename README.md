@@ -6,8 +6,8 @@
 
 ### 桌面上的工具
 
-- [**EasyKVM**](https://github.com/luoqi1024/EasyKVM)　两台电脑共用一块屏幕，按一次快捷键，画面和键鼠一起切过去。
-- [**Workspace Sync**](https://github.com/luoqi1024/magpie-workspace-sync)　一个 Magpie 插件，帮我在不同的 AI 编程助手之间同步项目列表。
+- [**EasyKVM**](https://github.com/luoqi1024/EasyKVM)　开发中的双机切换工具，目标是用一个快捷键同时切换显示器输入源和键鼠。
+- [**Workspace Sync**](https://github.com/luoqi1024/magpie-workspace-sync)　用 Magpie 在不同的 AI 编程助手之间同步项目列表。
 
 ### 取景器里
 
