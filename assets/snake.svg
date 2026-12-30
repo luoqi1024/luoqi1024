@@ -402,6 +402,7 @@
 <rect x="952" y="73" width="14" height="14" rx="3" fill="#23294a"/>
 <rect x="952" y="90" width="14" height="14" rx="3" fill="#23294a"/>
 <rect x="952" y="107" width="14" height="14" rx="3" fill="#23294a"/>
+<rect x="952" y="124" width="14" height="14" rx="3" fill="#23294a"/>
 <g class="moving"><animateMotion dur="22s" begin="0.5598s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion><rect x="-5.1" y="-5.1" width="10.2" height="10.2" rx="4" fill="#4ae7ff" opacity="0.34"/></g>
 <g class="moving"><animateMotion dur="22s" begin="0.5038s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion><rect x="-5.34" y="-5.34" width="10.68" height="10.68" rx="4" fill="#4ae7ff" opacity="0.41"/></g>
 <g class="moving"><animateMotion dur="22s" begin="0.4478s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion><rect x="-5.58" y="-5.58" width="11.16" height="11.16" rx="4" fill="#4ae7ff" opacity="0.47"/></g>
